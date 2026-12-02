@@ -1,0 +1,21 @@
+
+qa-automation-portfolio/
+│
+├── manual-testing/
+│   ├── test-cases/
+│   └── bug-reports/
+│
+├── api-testing/
+│   ├── postman-collections/
+│   └── test-data/
+│
+├── playwright-automation/
+│   ├── tests/
+│   ├── pages/
+│   ├── fixtures/
+│   └── playwright.config.js
+│
+├── screenshots/
+│
+└── README.md
+  
